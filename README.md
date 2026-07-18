@@ -20,6 +20,11 @@
 
 **Code** — TypeScript · React · CSS (enough to ship what I design)
 
+## Publications
+
+- **Perceiving Synchrony: Determining Thermal-Tactile Simultaneity Windows** — with Lynette A. Jones, Masahiko Terao, and Hsin-Ni Ho. *IEEE Transactions on Haptics*, 17(4), 2024. [doi](https://doi.org/10.1109/TOH.2024.3452102)
+- **Determination of the Thermal-tactile Simultaneity Window for Multisensory Cutaneous Displays** — with Masahiko Terao, Lynette A. Jones, and Hsin-Ni Ho. *IEEE World Haptics Conference (WHC)*, 2023. [doi](https://doi.org/10.1109/WHC56415.2023.10224482)
+
 ## Find me
 
-[Medium](https://medium.com/@takuyajodai) · takuya@adora-app.com
+[Medium](https://medium.com/@takuyajodai)
