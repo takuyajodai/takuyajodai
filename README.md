@@ -2,11 +2,11 @@
 
 **Product designer at [Adora](https://adora-app.com)** — designing [Kodomamo](https://kodomamo.com), an app that keeps kids safe online. I also write code when it makes the design better.
 
-<!-- TODO: add a demo GIF of edge-aura here
 <p align="center">
-  <img src="assets/edge-aura-demo.gif" alt="edge-aura — a Siri-style edge glow effect" width="640" />
+  <a href="https://github.com/takuyajodai/edge-aura">
+    <img src="assets/edge-aura-demo.gif" alt="edge-aura — a Siri-style edge glow effect" width="640" />
+  </a>
 </p>
--->
 
 ## What I'm up to
 
